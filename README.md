@@ -1,0 +1,1 @@
+12-1-2026. The first day I actually hand typed a script from start to finish that AI did no writing or editing. I used stack oveflow like it was 2012. The script will just print 2 weaknesses, not combined. It will just show a weakness for each type. It's nothing special, but no AI wrote it or committed it. I finally finished something. Yay. 
